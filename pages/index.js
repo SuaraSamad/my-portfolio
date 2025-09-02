@@ -32,7 +32,7 @@ const Home = () => (
         bg={useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')}
         css={{ backdropFilter: 'blur(10px)' }}
       >
-        Hello, I&apos;m an  fullstack developer based in Lagos, Nigeria.
+        Hello, I&apos;m an fullstack developer based in Lagos, Nigeria.
       </Box>
 
       <Box display={{ md: 'flex' }}>
@@ -40,7 +40,7 @@ const Home = () => (
           <Heading as="h2" variant="page-title">
             Samad Suara
           </Heading>
-          <p>Digital Craftsman ( Developer / Photographer )</p>
+          <p>Digital Craftsman (Developer/Photographer)</p>
         </Box>
         <Box
           flexShrink={0}
@@ -73,9 +73,14 @@ const Home = () => (
           Work
         </Heading>
         <Paragraph>
-        Samad is a full-stack developer based in Nigeria, passionate about building practical and user-friendly digital solutions. He enjoys working across the tech stack—from crafting responsive front-end interfaces to designing robust back-end systems. With growing experience in Web3 development using tools like the Internet Computer Protocol (ICP), he continues to explore innovative ways to enhance the web. In his free time, Suara enjoys photography, flying drones, and playing soccer—bringing creativity and focus into everything he does.
-
-{' '}
+          Samad is a full-stack developer based in Nigeria, passionate about
+          building practical and user-friendly digital solutions. He enjoys
+          working across the tech stack—from crafting responsive front-end
+          interfaces to designing robust back-end systems. With growing
+          experience in Web3 development using tools like the Internet Computer
+          Protocol (ICP), he continues to explore innovative ways to enhance the
+          web. In his free time, Suara enjoys photography, flying drones, and
+          playing soccer—bringing creativity and focus into everything he does.{' '}
           {/* <Link as={NextLink} href="/works/inkdrop" passHref scroll={false}>
             Inkdrop
           </Link>
@@ -136,9 +141,8 @@ const Home = () => (
         <Paragraph>
           Art, Music,{' '}
           {/* <Link href="https://illust.odoruinu.net/" target="_blank"> */}
-            Drawing
-          {/* </Link> */}
-          , Playing Football,{' '}
+          Drawing
+          {/* </Link> */}, Playing Football,{' '}
           <Link href="https://gallerybysamad.pixieset.com" target="_blank">
             Photography
           </Link>
@@ -196,7 +200,7 @@ const Home = () => (
             </Link>
           </ListItem>
         </List>
-{/* 
+        {/* 
         <SimpleGrid columns={[1, 2, 2]} gap={6}>
           <GridItem
             href="https://www.youtube.com/devaslife"

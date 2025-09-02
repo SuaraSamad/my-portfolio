@@ -26,15 +26,15 @@ const Work = () => (
       <List ml={4} my={4}>
         <ListItem>
           <Meta>Stack</Meta>
-          <span>DeepLearning, neural-style, Caffe, NodeJS</span>
+          <span>EJS, CSS, ExpressJS, NodeJS</span>
         </ListItem>
         <ListItem>
           <Meta>Presentation</Meta>
-          <Link href="https://speakerdeck.com/craftzdog/the-fun-deep-learning">
-            The fun Deep Learning <ExternalLinkIcon mx="2px" />
+          <Link href="https://family-tracker-hlhu.onrender.com/">
+            Family Tracker <ExternalLinkIcon mx="2px" />
           </Link>
         </ListItem>
-        <ListItem>
+        {/* <ListItem>
           <Meta>Blogpost</Meta>
           <Link href="https://archive.craftz.dog/blog.odoruinu.net/2015/12/23/the-four-painters-a-video-work-created-with-deep-learning/">
             The four painters: A Video Work Created with Deep Learning{' '}
@@ -47,7 +47,7 @@ const Work = () => (
             Deep Learningを使って映像作品を作った
             <ExternalLinkIcon mx="2px" />
           </Link>
-        </ListItem>
+        </ListItem> */}
       </List>
 
       {/* <Heading as="h4" fontSize={16} my={6}>
